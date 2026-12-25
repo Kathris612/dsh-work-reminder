@@ -1,5 +1,7 @@
 # DSH Work Reminder
 
+<img src="assets/icon-180.png" width="96" height="96" alt="DSH Work Reminder icon">
+
 An unobtrusive end-of-turn reminder for DeepSeek Harness: an in-app text notice, a gentle chime, and a silent desktop notification when the app is in the background.
 
 English | [简体中文](README.md) · [MIT License](LICENSE)

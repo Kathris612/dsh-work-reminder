@@ -1,5 +1,7 @@
 # DSH Work Reminder
 
+<img src="assets/icon-180.png" width="96" height="96" alt="DSH Work Reminder icon">
+
 给 DeepSeek Harness 的工作加一条不挡路的收尾提醒：应用内文字提示、轻提示音，以及在后台时的静音桌面通知。
 
 简体中文 | [English](README.en.md) · [MIT License](LICENSE)
