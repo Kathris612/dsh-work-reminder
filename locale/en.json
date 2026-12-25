@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Work Reminder",
+    "description": "Shows an in-app reminder and plays a gentle chime when an assistant turn finishes; sends a silent desktop notification when the window is in the background and notifications are allowed."
+  }
+}

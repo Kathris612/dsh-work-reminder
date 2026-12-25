@@ -1,0 +1,63 @@
+{
+  "name": "dsh-work-reminder",
+  "version": "1.0.0",
+  "description": "Notifies you when an assistant turn finishes, with an in-app reminder, a gentle chime, and a background desktop notification when available.",
+  "license": "MIT",
+  "author": "Kathris612",
+  "type": "module",
+  "homepage": "https://github.com/Kathris612/dsh-work-reminder#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kathris612/dsh-work-reminder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kathris612/dsh-work-reminder/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notification",
+    "reminder",
+    "work-reminder"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session-status",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,4 @@
+# Bundle patch: mount the work-reminder row once in this profile.
+- insert:
+    - id: work-reminder
+      name: 'dsh-work-reminder'
