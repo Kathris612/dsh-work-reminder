@@ -53,7 +53,7 @@ Background desktop notifications depend on the DSH host's notification permissio
 
 ## Compatibility
 
-Developed and verified on DSH Desktop `0.3.0-rc.5` (Windows). The plugin uses DSH client slots, session status, and session event APIs; compatibility with other DSH versions depends on those interfaces.
+Verified on DSH Desktop `0.4.0-rc.1` (Windows), while retaining compatibility with `0.3.0-rc.5`. The plugin uses DSH client slots, session status, and session event APIs; compatibility with other DSH versions depends on those interfaces.
 
 ## Development
 

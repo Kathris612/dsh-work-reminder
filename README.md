@@ -53,7 +53,7 @@ dsh plugin --profile <profile> add github:Kathris612/dsh-work-reminder
 
 ## 兼容性
 
-在 DSH Desktop `0.3.0-rc.5`（Windows）上开发并验证。插件使用 DSH 的 Client Slot、会话状态和事件 API；其他 DSH 版本是否可用取决于这些接口是否兼容。
+在 DSH Desktop `0.4.0-rc.1`（Windows）上验证，并保留对 `0.3.0-rc.5` 的兼容。插件使用 DSH 的 Client Slot、会话状态和事件 API；其他 DSH 版本是否可用取决于这些接口是否兼容。
 
 ## 开发
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-work-reminder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notifies you when an assistant turn finishes, with an in-app reminder, a gentle chime, and a background desktop notification when available.",
   "license": "MIT",
   "author": "Kathris612",

@@ -593,7 +593,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'sessions', 'uiSession', 'uiSession.sessionStatus', 'uiWorkspace', 'locale'],
+      inject: ['slots', 'sessions', 'uiSession', 'uiSession:sessionStatus', 'uiWorkspace', 'locale'],
       apply(ctx) {
         const runtime = { sessions: ctx.sessions, uiWorkspace: ctx.uiWorkspace, locale: ctx.locale };
         const BoundLayer = (props) => h(WorkReminderLayer, { ...props, runtime });

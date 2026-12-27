@@ -36,7 +36,7 @@ const en = getText({ locale: { getLocale: () => ({ active: 'en-US' }) } });
 test('registers under the renamed module id and exposes the overlay slot', () => {
   assert.equal(definition.id, 'dsh-work-reminder');
   assert.deepEqual(Array.from(client.inject), [
-    'slots', 'sessions', 'uiSession', 'uiSession.sessionStatus', 'uiWorkspace', 'locale',
+    'slots', 'sessions', 'uiSession', 'uiSession:sessionStatus', 'uiWorkspace', 'locale',
   ]);
   let registration;
   client.apply({
